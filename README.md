@@ -11,7 +11,7 @@
 
 **Rule-based labels and badges on product images for Adobe Commerce, built as an App Builder app.**
 
-Built by [Sohel Rana](https://sohelrana.io), Adobe Certified Master Architect and Claude Certified Architect – Foundations (CCAR-F).
+Built by [Sohel Rana](https://sohelrana.io), Adobe Certified Master Architect and Claude Certified Architect – Professional (CCAR-P) and Foundations (CCAR-F).
 
 [Quick start](#quick-start) · [Screenshots](#screenshots) · [Rule format](docs/rules.md) · [Storefront kit](storefront/README.md) · [Contributing](CONTRIBUTING.md)
 
